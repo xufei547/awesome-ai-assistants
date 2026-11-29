@@ -131,6 +131,8 @@ A curated list of AI personal assistants, autonomous agents, and related tools.
 
 - [AI Assistant Examples](https://github.com/xufei547/ai-assistant-examples) - Code examples for WhatsApp, Telegram, Discord bots
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Reference implementation of structured AI whiteboard lessons and interruption benchmarks, with a free recorded replay gallery; new generation requires API keys.
 ### Articles & Guides
 
 - [What are AI Agents?](https://www.promptingguide.ai/research/llm-agents) - Comprehensive guide to LLM agents
