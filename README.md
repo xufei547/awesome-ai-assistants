@@ -35,6 +35,7 @@ A curated list of AI personal assistants, autonomous agents, and related tools.
 
 | Name | Description | License |
 |------|-------------|---------|
+| [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) | Tutor skill with source-grounded study planning and permission-gated actions; own-material AI calls need keys. | MIT |
 | [Open Assistant](https://github.com/LAION-AI/Open-Assistant) | Open-source ChatGPT alternative | Apache 2.0 |
 | [LocalAI](https://github.com/mudler/LocalAI) | Self-hosted, local-first AI assistant | MIT |
 | [Jan](https://github.com/janhq/jan) | Open-source ChatGPT alternative that runs offline | AGPL-3.0 |
