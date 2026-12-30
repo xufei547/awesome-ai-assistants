@@ -53,6 +53,7 @@ A curated list of AI personal assistants, autonomous agents, and related tools.
 | [Gemini](https://gemini.google.com) | Google's multimodal AI assistant | Free / $20/mo |
 | [Copilot](https://copilot.microsoft.com) | Microsoft's AI companion powered by GPT-4 | Free / Paid |
 | [Perplexity](https://perplexity.ai) | AI-powered search and answer engine | Free / $20/mo |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat assistant by Seb AI Inc, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio for building projects | Free / Paid |
 
 ### Specialized Assistants
 
